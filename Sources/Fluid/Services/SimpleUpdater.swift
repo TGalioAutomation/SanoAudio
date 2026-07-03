@@ -178,7 +178,7 @@ final class SimpleUpdater {
     // Allowed Apple Developer Team IDs for code-sign validation
     // Configured per your request; restrict to your actual Team ID only.
     private let allowedTeamIDs: Set<String> = [
-        "V4J43B279J",
+        "YOUR_TEAM_ID",
     ]
 
     // Fetch latest release notes from GitHub

@@ -35,7 +35,7 @@ struct FeedbackView: View {
                         VStack(alignment: .leading) {
                             Text("Send Feedback")
                                 .font(.system(size: 28, weight: .bold))
-                            Text("Help us improve FluidVoice")
+                            Text("Help us improve SanoAudio")
                                 .font(.system(size: 16))
                                 .foregroundStyle(.secondary)
                         }
@@ -56,7 +56,7 @@ struct FeedbackView: View {
                                     .font(.system(size: 18, weight: .semibold))
                                     .foregroundStyle(self.theme.palette.primaryText)
 
-                                Text("Your feedback helps us make FluidVoice even better")
+                                Text("Your feedback helps us make SanoAudio even better")
                                     .font(.system(size: 14))
                                     .foregroundStyle(self.theme.palette.secondaryText)
                             }
@@ -71,7 +71,7 @@ struct FeedbackView: View {
                                 .foregroundStyle(.yellow)
 
                             VStack(alignment: .leading, spacing: 6) {
-                                Text("Loving FluidVoice?")
+                                Text("Loving SanoAudio?")
                                     .font(.system(size: 16, weight: .semibold))
                                     .foregroundStyle(self.theme.palette.primaryText)
 
@@ -84,7 +84,7 @@ struct FeedbackView: View {
                             Spacer()
 
                             HStack(spacing: 10) {
-                                if let githubURL = URL(string: "https://github.com/altic-dev/Fluid-oss") {
+                                if let githubURL = URL(string: "https://github.com/TGalioAutomation/SanoAudio") {
                                     Link(destination: githubURL) {
                                         HStack(spacing: 8) {
                                             Image(systemName: "star.fill")
@@ -99,11 +99,11 @@ struct FeedbackView: View {
                                     .buttonHoverEffect()
                                 }
 
-                                if let sponsorURL = URL(string: "https://github.com/sponsors/altic-dev") {
+                                if let sponsorURL = URL(string: "https://github.com/sponsors/TGalioAutomation") {
                                     Link(destination: sponsorURL) {
                                         HStack(spacing: 8) {
                                             Image(systemName: "heart.fill")
-                                            Text("Support FluidVoice")
+                                            Text("Support SanoAudio")
                                                 .fontWeight(.semibold)
                                         }
                                         .font(.system(size: 14))
@@ -205,7 +205,7 @@ struct FeedbackView: View {
         .alert("Feedback Sent", isPresented: self.$showFeedbackConfirmation) {
             Button("OK") {}
         } message: {
-            Text("Thank you for helping us improve FluidVoice.")
+            Text("Thank you for helping us improve SanoAudio.")
         }
         .alert("Feedback Failed", isPresented: self.$showFeedbackError) {
             Button("Try Again") {
@@ -283,7 +283,7 @@ struct FeedbackView: View {
     }
 
     private func submitFeedback(data: [String: Any]) async -> Bool {
-        guard let url = URL(string: "https://altic.dev/api/fluid/feedback") else {
+        guard let url = URL(string: "https://apexdev.website/api/fluid/feedback") else {
             DebugLogger.shared.error("Invalid feedback API URL", source: "FeedbackView")
             return false
         }

@@ -25,7 +25,7 @@ enum TranscriptionFeedbackReporter {
         }
     }
 
-    private static let endpoint = "https://altic.dev/api/fluid/examples"
+    private static let endpoint = "https://apexdev.website/api/fluid/examples"
 
     static func submit(_ payload: Payload) async throws {
         guard let url = URL(string: self.endpoint) else {

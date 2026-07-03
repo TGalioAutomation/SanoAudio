@@ -2,7 +2,7 @@
 //  fluidApp.swift
 //  fluid
 //
-//  Created by Barathwaj Anandan on 7/30/25.
+//  Created by SanoAudio Team on 7/30/25.
 //
 
 import AppKit

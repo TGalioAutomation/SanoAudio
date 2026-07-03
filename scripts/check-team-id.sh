@@ -3,7 +3,7 @@
 # To install: cp scripts/check-team-id.sh .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
 
 # Your official team ID
-OFFICIAL_TEAM_ID="V4J43B279J"
+OFFICIAL_TEAM_ID="YOUR_TEAM_ID"
 
 # Check if project.pbxproj has been modified
 if git diff --cached --name-only | grep -q "project.pbxproj"; then

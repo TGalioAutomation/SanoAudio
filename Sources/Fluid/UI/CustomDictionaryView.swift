@@ -90,7 +90,7 @@ struct CustomDictionaryView: View {
     private var trainingRecorderDetail: String {
         self.normalizedTrainingReplacement.isEmpty
             ? "Type the correct text first."
-            : "Keep trying until FluidVoice understands you 3 times in a row."
+            : "Keep trying until SanoAudio understands you 3 times in a row."
     }
 
     private var trainingRecorderStatusText: String {
@@ -322,7 +322,7 @@ struct CustomDictionaryView: View {
                     VStack(alignment: .leading, spacing: 3) {
                         Text("Teach Words")
                             .font(self.theme.typography.sectionTitle)
-                        Text("Show FluidVoice the right spelling, by voice or by typing.")
+                        Text("Show SanoAudio the right spelling, by voice or by typing.")
                             .font(self.theme.typography.caption)
                             .foregroundStyle(self.theme.palette.secondaryText)
                     }
@@ -380,7 +380,7 @@ struct CustomDictionaryView: View {
 
     private var trainReplacementComposer: some View {
         VStack(alignment: .leading, spacing: self.theme.metrics.spacing.sm) {
-            TextField("Type the correct text, e.g. FluidVoice", text: self.$trainingReplacement)
+            TextField("Type the correct text, e.g. SanoAudio", text: self.$trainingReplacement)
                 .textFieldStyle(.roundedBorder)
                 .disabled(self.isTrainingRecording || self.isTrainingProcessing)
                 .onChange(of: self.trainingReplacement) { oldValue, newValue in
@@ -484,7 +484,7 @@ struct CustomDictionaryView: View {
 
     private var manualTriggerField: some View {
         VStack(alignment: .leading, spacing: self.theme.metrics.spacing.sm) {
-            Text("When FluidVoice hears")
+            Text("When SanoAudio hears")
                 .font(self.theme.typography.captionStrong)
             TextField("fluid voice, fluid boys", text: self.$manualTriggersText)
                 .textFieldStyle(.roundedBorder)
@@ -499,7 +499,7 @@ struct CustomDictionaryView: View {
         VStack(alignment: .leading, spacing: self.theme.metrics.spacing.sm) {
             Text("Change it to")
                 .font(self.theme.typography.captionStrong)
-            TextField("FluidVoice", text: self.$manualReplacement)
+            TextField("SanoAudio", text: self.$manualReplacement)
                 .textFieldStyle(.roundedBorder)
                 .onSubmit { self.addManualReplacementIfValid() }
             Text("This is what appears in your transcription.")
@@ -736,7 +736,7 @@ struct CustomDictionaryView: View {
                                     .foregroundStyle(self.theme.palette.tertiaryText)
                             }
                         }
-                        Text("Words and phrases FluidVoice will correct automatically.")
+                        Text("Words and phrases SanoAudio will correct automatically.")
                             .font(self.theme.typography.caption)
                             .foregroundStyle(self.theme.palette.secondaryText)
                     }
@@ -1401,7 +1401,7 @@ private enum DictionaryComposerMode: CaseIterable, Identifiable {
     var detail: String {
         switch self {
         case .train:
-            return "Say it a few times so FluidVoice can catch the versions it hears."
+            return "Say it a few times so SanoAudio can catch the versions it hears."
         case .manual:
             return "Type the misheard text and the spelling you want."
         }
@@ -1838,7 +1838,7 @@ struct AddBoostTermSheet: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("Preferred Word or Phrase")
                         .font(.subheadline.weight(.medium))
-                    TextField("FluidVoice", text: self.$termText)
+                    TextField("SanoAudio", text: self.$termText)
                         .textFieldStyle(.roundedBorder)
                         .onSubmit { self.saveIfValid() }
                 }
@@ -1930,7 +1930,7 @@ struct EditBoostTermSheet: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("Preferred Word or Phrase")
                         .font(.subheadline.weight(.medium))
-                    TextField("FluidVoice", text: self.$termText)
+                    TextField("SanoAudio", text: self.$termText)
                         .textFieldStyle(.roundedBorder)
                         .onSubmit { self.saveIfValid() }
                 }
@@ -2119,7 +2119,7 @@ struct AddDictionaryEntrySheet: View {
                 Text("This is what will appear in the final transcription.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
-                TextField("FluidVoice", text: self.$replacement)
+                TextField("SanoAudio", text: self.$replacement)
                     .textFieldStyle(.roundedBorder)
                     .onSubmit { self.saveIfValid() }
             }
@@ -2269,7 +2269,7 @@ struct EditDictionaryEntrySheet: View {
                 Text("This is what will appear in the final transcription.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
-                TextField("FluidVoice", text: self.$replacement)
+                TextField("SanoAudio", text: self.$replacement)
                     .textFieldStyle(.roundedBorder)
                     .onSubmit { self.saveIfValid() }
             }

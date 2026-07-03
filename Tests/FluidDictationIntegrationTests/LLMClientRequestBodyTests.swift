@@ -1,7 +1,7 @@
-@testable import FluidVoice_Debug
+@testable import SanoAudio_Debug
 import XCTest
 
-// Regression tests for https://github.com/altic-dev/FluidVoice/issues/295
+// Regression tests for https://github.com/TGalioAutomation/SanoAudio/issues/295
 // Ollama and compatible OpenAI-format providers treat an absent `stream` key as true.
 // The fix is to always send the key explicitly, whether streaming or not.
 

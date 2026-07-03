@@ -1,5 +1,5 @@
 import AppKit
-@testable import FluidVoice_Debug
+@testable import SanoAudio_Debug
 import Foundation
 import XCTest
 
