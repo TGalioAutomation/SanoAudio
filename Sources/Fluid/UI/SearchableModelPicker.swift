@@ -1,6 +1,6 @@
 //
 //  SearchableModelPicker.swift
-//  Fluid
+//  SanoAudio
 //
 //  A searchable picker for selecting AI models.
 //  Uses a popover with search field for better UX.

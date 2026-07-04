@@ -211,7 +211,7 @@ Whisper supports up to 99 languages, depending on the model size you choose.
 ```bash
 git clone https://github.com/TGalioAutomation/SanoAudio.git
 cd SanoAudio
-open Fluid.xcodeproj
+open SanoAudio.xcodeproj
 ```
 
 Build and run in Xcode. All dependencies are managed via Swift Package Manager.
@@ -219,7 +219,7 @@ Build and run in Xcode. All dependencies are managed via Swift Package Manager.
 ### Build Only (No Signing)
 
 ```bash
-xcodebuild -project Fluid.xcodeproj -scheme Fluid -destination 'platform=macOS' build CODE_SIGNING_ALLOWED=NO
+xcodebuild -project SanoAudio.xcodeproj -scheme SanoAudio -destination 'platform=macOS' build CODE_SIGNING_ALLOWED=NO
 ```
 
 ---
@@ -254,13 +254,13 @@ Contributions are welcome! Please create an issue first to discuss major changes
 ## Run Integration Tests
 
 ```bash
-xcodebuild test -project Fluid.xcodeproj -scheme Fluid -destination 'platform=macOS'
+xcodebuild test -project SanoAudio.xcodeproj -scheme SanoAudio -destination 'platform=macOS'
 ```
 
 CI uses unsigned builds:
 
 ```bash
-xcodebuild test -project Fluid.xcodeproj -scheme Fluid -destination 'platform=macOS' CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO
+xcodebuild test -project SanoAudio.xcodeproj -scheme SanoAudio -destination 'platform=macOS' CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO
 ```
 
 ---

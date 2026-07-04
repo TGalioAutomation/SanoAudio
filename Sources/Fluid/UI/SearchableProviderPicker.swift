@@ -1,6 +1,6 @@
 //
 //  SearchableProviderPicker.swift
-//  Fluid
+//  SanoAudio
 //
 //  A searchable picker for selecting AI providers.
 //  Uses a popover with search field for better UX when there are many providers.

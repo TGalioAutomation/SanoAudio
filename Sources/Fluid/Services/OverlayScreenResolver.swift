@@ -1,6 +1,6 @@
 //
 //  OverlayScreenResolver.swift
-//  Fluid
+//  SanoAudio
 //
 
 import AppKit

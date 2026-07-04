@@ -89,8 +89,8 @@ Build reliable automated test coverage for SanoAudio native macOS UI behavior (o
 5. Test docs include how to run locally.
 
 ## Local Run Commands (to finalize when branch starts)
-- Unit tests: `xcodebuild test -project Fluid.xcodeproj -scheme Fluid -destination 'platform=macOS,arch=arm64' -only-testing:FluidTests`
-- UI tests: `xcodebuild test -project Fluid.xcodeproj -scheme Fluid -destination 'platform=macOS,arch=arm64' -only-testing:SanoAudioUITests`
+- Unit tests: `xcodebuild test -project SanoAudio.xcodeproj -scheme SanoAudio -destination 'platform=macOS,arch=arm64' -only-testing:FluidTests`
+- UI tests: `xcodebuild test -project SanoAudio.xcodeproj -scheme SanoAudio -destination 'platform=macOS,arch=arm64' -only-testing:SanoAudioUITests`
 
 ## Notes
 - Keep internal compatibility symbols (`rewrite*`) unchanged in this automation branch unless needed for explicit test seams.

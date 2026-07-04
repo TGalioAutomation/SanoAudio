@@ -12,7 +12,7 @@
     {
       "identity" : "dynamicnotchkit",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/altic-dev/DynamicNotchKit.git",
+      "location" : "https://github.com/TGalioAutomation/DynamicNotchKit.git",
       "state" : {
         "branch" : "main",
         "revision" : "708f31da5319436c64059ee7ae566953407063d7"
@@ -21,7 +21,7 @@
     {
       "identity" : "fluidaudio",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/altic-dev/FluidAudio.git",
+      "location" : "https://github.com/TGalioAutomation/FluidAudio.git",
       "state" : {
         "branch" : "B/cohere-coreml-asr",
         "revision" : "72625bbccf9f6c797a540a1f1cb66a4cb60753eb"

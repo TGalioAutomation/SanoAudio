@@ -25,9 +25,9 @@ final class FileLogger {
 
     private init() {
         let baseDirectory = self.fileManager.urls(for: .libraryDirectory, in: .userDomainMask).first ?? URL(fileURLWithPath: NSTemporaryDirectory())
-        self.logDirectory = baseDirectory.appendingPathComponent("Logs/Fluid", isDirectory: true)
-        self.logFileURL = self.logDirectory.appendingPathComponent("Fluid.log", isDirectory: false)
-        self.backupLogURL = self.logDirectory.appendingPathComponent("Fluid.log.1", isDirectory: false)
+        self.logDirectory = baseDirectory.appendingPathComponent("Logs/SanoAudio", isDirectory: true)
+        self.logFileURL = self.logDirectory.appendingPathComponent("SanoAudio.log", isDirectory: false)
+        self.backupLogURL = self.logDirectory.appendingPathComponent("SanoAudio.log.1", isDirectory: false)
         self.legacyLogFileURL = self.logDirectory.appendingPathComponent("fluid.log", isDirectory: false)
         self.legacyBackupLogURL = self.logDirectory.appendingPathComponent("fluid.log.1", isDirectory: false)
 

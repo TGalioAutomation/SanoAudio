@@ -224,7 +224,7 @@ final class TypingService {
         return Self.isCurrentlyFocusedElement(element, expectedPID: pid)
     }
 
-    /// Best-effort: activates the app with the given PID, unless it's Fluid itself.
+    /// Best-effort: activates the app with the given PID, unless it's SanoAudio itself.
     @discardableResult
     static func activateApp(pid: pid_t) -> Bool {
         guard pid > 0 else { return false }

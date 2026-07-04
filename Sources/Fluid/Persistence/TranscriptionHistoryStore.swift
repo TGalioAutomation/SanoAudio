@@ -1,6 +1,6 @@
 //
 //  TranscriptionHistoryStore.swift
-//  Fluid
+//  SanoAudio
 //
 //  Persistence manager for Transcription Mode history
 //

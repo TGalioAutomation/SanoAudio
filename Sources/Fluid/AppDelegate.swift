@@ -1,6 +1,6 @@
 //
 //  AppDelegate.swift
-//  Fluid
+//  SanoAudio
 //
 //  Created by SanoAudio Team on 9/22/25.
 //
@@ -324,7 +324,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, UNUserNotificationCenterDele
                         title: isBeta ? "No Beta Updates" : "No Updates",
                         message: isBeta
                             ? "You're already running the latest build available in the beta channel."
-                            : "You're already running the latest version of Fluid!"
+                            : "You're already running the latest version of SanoAudio!"
                     )
                 } else {
                     DebugLogger.shared.error("Update check failed: \(error)", source: "AppDelegate")

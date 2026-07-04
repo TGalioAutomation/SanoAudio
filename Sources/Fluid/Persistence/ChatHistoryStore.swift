@@ -1,6 +1,6 @@
 //
 //  ChatHistoryStore.swift
-//  Fluid
+//  SanoAudio
 //
 //  Persistence manager for Command Mode chat history
 //

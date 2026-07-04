@@ -1,6 +1,6 @@
 //
 //  NotchOverlayManager.swift
-//  Fluid
+//  SanoAudio
 //
 //  Created by Assistant
 //

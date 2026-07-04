@@ -1805,7 +1805,7 @@ final class AIEnhancementSettingsViewModel: ObservableObject {
         guard let target = self.resolveBindingTargetApp() else {
             self.appPromptBindingErrorMessage = "Could not detect a target app. Focus another app window (outside SanoAudio) and try again."
             DebugLogger.shared.info(
-                "App prompt binding skipped: unable to resolve non-Fluid target app",
+                "App prompt binding skipped: unable to resolve non-SanoAudio target app",
                 source: "AISettingsView"
             )
             return

@@ -1,6 +1,6 @@
 //
 //  AppServices.swift
-//  Fluid
+//  SanoAudio
 //
 //  Centralized service container to reduce SwiftUI view type complexity.
 //  By holding heavy services here (outside ContentView's @StateObject declarations),

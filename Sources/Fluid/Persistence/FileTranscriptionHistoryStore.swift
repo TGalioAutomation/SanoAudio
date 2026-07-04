@@ -1,6 +1,6 @@
 //
 //  FileTranscriptionHistoryStore.swift
-//  Fluid
+//  SanoAudio
 //
 //  Persistence for file (meeting) transcription history so results survive navigation.
 //

@@ -1,6 +1,6 @@
 //
 //  BottomOverlayView.swift
-//  Fluid
+//  SanoAudio
 //
 //  Bottom overlay for transcription (alternative to notch overlay)
 //

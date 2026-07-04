@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Central theme definition for the Fluid app. All colors, spacings and materials
+/// Central theme definition for the SanoAudio app. All colors, spacings and materials
 /// should be defined here to keep styling consistent and easy to evolve.
 struct AppTheme {
     struct Palette {

@@ -199,7 +199,7 @@ struct FluidIconAdvanced: View {
 }
 
 // Preview for development
-#Preview("Fluid Icon Variants") {
+#Preview("SanoAudio Icon Variants") {
     VStack(spacing: 20) {
         Text("Standard Geometric F")
             .font(.headline)

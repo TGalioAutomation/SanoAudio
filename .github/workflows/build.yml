@@ -44,14 +44,14 @@ jobs:
       run: xcodebuild -version
       
     - name: Resolve Swift Package Dependencies
-      run: xcodebuild -resolvePackageDependencies -project Fluid.xcodeproj -scheme Fluid
+      run: xcodebuild -resolvePackageDependencies -project SanoAudio.xcodeproj -scheme SanoAudio
       
     - name: Build Project
       run: |
         set -o pipefail
         xcodebuild clean build \
-          -project Fluid.xcodeproj \
-          -scheme Fluid \
+          -project SanoAudio.xcodeproj \
+          -scheme SanoAudio \
           -destination 'platform=macOS,arch=arm64' \
           CODE_SIGN_IDENTITY="" \
           CODE_SIGNING_REQUIRED=NO \
@@ -63,8 +63,8 @@ jobs:
       run: |
         set -o pipefail
         xcodebuild test \
-          -project Fluid.xcodeproj \
-          -scheme Fluid \
+          -project SanoAudio.xcodeproj \
+          -scheme SanoAudio \
           -destination 'platform=macOS,arch=arm64' \
           CODE_SIGN_IDENTITY="" \
           CODE_SIGNING_REQUIRED=NO \

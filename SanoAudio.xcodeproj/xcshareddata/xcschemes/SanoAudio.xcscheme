@@ -18,7 +18,7 @@
                BlueprintIdentifier = "7C078D8E2E3B339200FB7CAC"
                BuildableName = "SanoAudio.app"
                BlueprintName = "fluid"
-               ReferencedContainer = "container:Fluid.xcodeproj">
+               ReferencedContainer = "container:SanoAudio.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -37,7 +37,7 @@
                BlueprintIdentifier = "7CDB0A1F2F3C4D5600FB7CAD"
                BuildableName = "FluidDictationIntegrationTests.xctest"
                BlueprintName = "FluidDictationIntegrationTests"
-               ReferencedContainer = "container:Fluid.xcodeproj">
+               ReferencedContainer = "container:SanoAudio.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -59,7 +59,7 @@
             BlueprintIdentifier = "7C078D8E2E3B339200FB7CAC"
             BuildableName = "SanoAudio.app"
             BlueprintName = "fluid"
-            ReferencedContainer = "container:Fluid.xcodeproj">
+            ReferencedContainer = "container:SanoAudio.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -76,7 +76,7 @@
             BlueprintIdentifier = "7C078D8E2E3B339200FB7CAC"
             BuildableName = "SanoAudio.app"
             BlueprintName = "fluid"
-            ReferencedContainer = "container:Fluid.xcodeproj">
+            ReferencedContainer = "container:SanoAudio.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
@@ -85,7 +85,7 @@
    </AnalyzeAction>
    <ArchiveAction
       buildConfiguration = "Release"
-      customArchiveName = "Fluid"
+      customArchiveName = "SanoAudio"
       revealArchiveInOrganizer = "YES">
    </ArchiveAction>
 </Scheme>
